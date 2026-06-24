@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Todo App</title>
+</head>
+
+<body>
+    <div class="max-w-3xl mx-auto my-5 p-2">
+        <h1 class="text-center font-bold text-2xl">My Todo List</h1>
+
+        <form id="todo-form" class="mt-5 flex w-full mx-auto gap-2">
+            <input type="text" name="todo" id="todo-input" placeholder="Add a new task..."
+                class="flex-1 px-4 py-2 border border-gray-300 rounded-lg">
+            <button type="submit" class="px-5 py-2 bg-blue-600 hover:bg-blue-700 text-white  rounded-lg">
+                <i class="fa-solid fa-plus"></i> Add Task
+            </button>
+        </form>
+
+        <h1 class="font-bold mt-5">List:</h1>
+        <table class="w-full text-sm">
+            <thead>
+                <tr class="border-b bg-gray-200">
+                    <th class="pl-4 py-3 text-left font-semibold">ID</th>
+                    <th class="py-3 text-left font-semibold">Description</th>
+                    <th class="py-3 text-left font-semibold">Status</th>
+                    <th class="py-3 text-left font-semibold">Actions</th>
+                </tr>
+            </thead>
+
+            <tbody>
+            </tbody>
+        </table>
+    </div>
+
+    <script src="dist/app.js" type="module" defer></script>
+</body>
+
+</html>
