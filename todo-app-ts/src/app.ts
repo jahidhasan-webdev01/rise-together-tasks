@@ -62,7 +62,7 @@ formEl?.addEventListener("submit", (e) => {
         if (!textEl) return;
 
         const currentText = textEl.textContent ?? "";
-        const newText = prompt("Edit your todo:", currentText);
+        const newText: string | null = prompt("Edit your todo:", currentText);
 
         if (newText === null) return;
         if (newText.trim() === "") {
